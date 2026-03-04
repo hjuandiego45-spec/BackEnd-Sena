@@ -1,0 +1,5 @@
+INDEX VERSION 1.134+C:\Users\USUARIO\OneDrive\Documents\SENA\2026\CRISTIAN\.metadata\.plugins\org.eclipse.jdt.core
+1865797976.index
+139201439.index
+2003232630.index
+2897859496.index
